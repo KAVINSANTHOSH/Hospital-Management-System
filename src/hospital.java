@@ -11,8 +11,8 @@ public class hospital extends HttpServlet {
         Class.forName("com.mysql.cj.jdbc.Driver");
         return DriverManager.getConnection(
                 "jdbc:mysql://localhost:3306/hospital_db",
-                "root",
-                "root@123");
+                "<your_username>",
+                "<your_password>");
     }
 
     protected void doGet(HttpServletRequest req, HttpServletResponse res) throws ServletException, IOException {
